@@ -1,0 +1,1059 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红描大本营18_红描大本营18官方入口_红描大本营18最新动态</title>
+<meta name="description" content="红描大本营18是面向红描爱好者的品牌社区，提供红描大本营18作品赏析、创作指南、活动资讯与会员服务，记录每一次落笔。">
+<meta name="keywords" content="红描大本营18,红描大本营18官方入口,红描作品,红描创作">
+<link rel="canonical" href="https://www.hongmiao18.example/">
+<meta property="og:title" content="红描大本营18_红描大本营18官方入口_红描大本营18最新动态">
+<meta property="og:description" content="红描大本营18品牌社区：作品赏析、创作指南、活动资讯与会员服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "红描大本营18",
+  "alternateName": "红描大本营18社区",
+  "url": "https://www.hongmiao18.example/",
+  "description": "红描大本营18是面向红描爱好者的品牌社区，提供作品赏析、创作指南与活动资讯。",
+  "foundingDate": "2018",
+  "slogan": "一笔红描，十八年心气",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "hello@hongmiao18.example",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --red:#a8152b;
+  --red-soft:#c53a4e;
+  --red-deep:#6f0d1d;
+  --ink:#1c2230;
+  --ink-2:#3c4557;
+  --line:#dfe3ea;
+  --bg:#f4f6f9;
+  --card:#ffffff;
+  --gold:#c08b3e;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,34,48,.08);
+  --shadow-hi:0 14px 36px rgba(168,21,43,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+::selection{background:var(--red);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- 顶部提示条 ---------- */
+.ticker{
+  background:linear-gradient(90deg,var(--red-deep),var(--red) 55%,var(--red-soft));
+  color:#fff;font-size:.82rem;padding:.5rem 0;overflow:hidden;
+}
+.ticker .wrap{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;justify-content:center}
+.ticker b{letter-spacing:.05em}
+.ticker span{opacity:.92}
+
+/* ---------- 导航 ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.16rem;letter-spacing:.02em}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:radial-gradient(circle at 30% 25%,var(--red-soft),var(--red) 60%,var(--red-deep));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+  box-shadow:0 4px 14px rgba(168,21,43,.35);
+}
+.logo em{font-style:normal;color:var(--red)}
+nav.links{margin-left:auto;display:flex;gap:.35rem;align-items:center}
+nav.links a{
+  padding:.5rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.links a:hover,nav.links a:focus-visible{background:#fdeef0;color:var(--red)}
+nav.links a.active{background:var(--red);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.searchbox{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .35rem .35rem .9rem}
+.searchbox input{border:0;outline:0;width:150px;font-size:.9rem;background:transparent;color:var(--ink)}
+.searchbox button{border:0;background:var(--red);color:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.82rem;transition:background .2s}
+.searchbox button:hover{background:var(--red-deep)}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .7rem;font-size:1rem}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(135deg,rgba(111,13,29,.92),rgba(168,21,43,.86) 45%,rgba(60,69,87,.9)),
+    url("https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:radial-gradient(circle at 80% 20%,rgba(255,255,255,.16),transparent 55%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:4.6rem 0 5rem}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  border:1px solid rgba(255,255,255,.45);padding:.25rem .8rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.05rem);line-height:1.28;margin:0 0 1rem;font-weight:800;letter-spacing:.01em}
+.hero h1 span{color:#ffd7a1}
+.hero p.lead{font-size:1.03rem;opacity:.95;margin:0 0 1.6rem;max-width:34em}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.72rem 1.5rem;font-size:.95rem;font-weight:600;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:#fff;color:var(--red-deep)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.22)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2.2rem}
+.hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.75rem .6rem;text-align:center}
+.hero-stats strong{display:block;font-size:1.3rem;letter-spacing:.02em}
+.hero-stats small{font-size:.76rem;opacity:.86}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:18px;padding:1.4rem;
+  box-shadow:0 24px 60px rgba(20,10,15,.34);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .8rem;color:var(--red-deep)}
+.hero-card img{border-radius:12px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.hero-card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;font-size:.8rem;color:#7b8496}
+
+/* ---------- 通用区块 ---------- */
+section{padding:4rem 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.8rem;flex-wrap:wrap}
+.sec-head .tag{font-size:.78rem;letter-spacing:.16em;color:var(--red);font-weight:700;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.35rem 0 0}
+.sec-head p{margin:.4rem 0 0;color:var(--ink-2);font-size:.93rem;max-width:46em}
+.divider{height:1px;background:var(--line);margin:0}
+
+/* ---------- 数据条 ---------- */
+.stats-band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:2rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stats-grid b{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--red)}
+.stats-grid span{font-size:.85rem;color:var(--ink-2)}
+
+/* ---------- 关于 ---------- */
+.about{background:#fff}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.about-grid figure{margin:0;position:relative}
+.about-grid figure img{border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover;aspect-ratio:4/3;width:100%}
+.about-grid figure figcaption{
+  position:absolute;left:14px;bottom:14px;background:rgba(28,34,48,.82);color:#fff;
+  font-size:.78rem;padding:.3rem .7rem;border-radius:999px;
+}
+.about p{color:var(--ink-2);margin:0 0 .9rem}
+.about ul{margin:0;padding:0;list-style:none;display:grid;gap:.6rem}
+.about ul li{display:flex;gap:.6rem;align-items:flex-start;font-size:.93rem;color:var(--ink-2)}
+.about ul li::before{
+  content:"◆";color:var(--red);font-size:.72rem;line-height:1.9;flex:0 0 auto;
+}
+
+/* ---------- 作品网格 + 筛选 ---------- */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.86rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--red-soft);color:var(--red)}
+.chip.active{background:var(--red);border-color:var(--red);color:#fff}
+.grid-works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hi);border-color:#f0c6ce}
+.card figure{margin:0;overflow:hidden;background:#eef1f5}
+.card figure img{width:100%;aspect-ratio:16/11;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.05)}
+.card .body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card .badge{align-self:flex-start;font-size:.72rem;background:#fdeef0;color:var(--red);border-radius:6px;padding:.18rem .55rem;font-weight:600}
+.card h3{font-size:1.03rem;margin:0}
+.card p{margin:0;font-size:.88rem;color:var(--ink-2);flex:1}
+.card .foot{display:flex;justify-content:space-between;align-items:center;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.8rem;color:#7b8496}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.22rem .68rem;
+  font-size:.8rem;color:var(--ink-2);display:inline-flex;gap:.3rem;align-items:center;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--red-soft);color:var(--red)}
+.like-btn.on{background:#fdeef0;border-color:var(--red-soft);color:var(--red);font-weight:700}
+.like-btn.pop{animation:pop .32s ease}
+@keyframes pop{0%{transform:scale(1)}50%{transform:scale(1.18)}100%{transform:scale(1)}}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- 指南 ---------- */
+.guide{background:linear-gradient(180deg,#fff,#f7f8fb)}
+.guide-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.15rem;transition:transform .2s,box-shadow .2s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step .no{font-size:1.5rem;font-weight:800;color:#f2c9d1;line-height:1}
+.step h3{font-size:1rem;margin:.5rem 0 .5rem}
+.step p{margin:0;font-size:.87rem;color:var(--ink-2)}
+.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem}
+.tip{background:#fff;border-left:3px solid var(--red);border-radius:10px;padding:1rem 1.1rem}
+.tip b{display:block;font-size:.92rem;margin-bottom:.3rem}
+.tip span{font-size:.86rem;color:var(--ink-2)}
+
+/* ---------- 资讯 ---------- */
+.news{background:#fff}
+.news-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem}
+.news-main{background:#f7f8fb;border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line)}
+.news-main h3{margin:.2rem 0 .6rem;font-size:1.25rem}
+.news-main p{color:var(--ink-2);font-size:.94rem;margin:0 0 1rem}
+.news-list{display:grid;gap:.9rem}
+.news-item{display:flex;gap:.9rem;padding:.85rem;border:1px solid var(--line);border-radius:12px;background:#fff;transition:box-shadow .2s,border-color .2s}
+.news-item:hover{box-shadow:var(--shadow);border-color:#f0c6ce}
+.news-item time{flex:0 0 auto;font-size:.78rem;color:var(--red);font-weight:700;padding-top:.15rem}
+.news-item div h4{margin:0 0 .2rem;font-size:.95rem}
+.news-item div p{margin:0;font-size:.83rem;color:var(--ink-2)}
+.news-item .fav{margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:8px;padding:.2rem .55rem;font-size:.78rem;color:var(--ink-2);align-self:flex-start;transition:all .2s}
+.news-item .fav:hover{border-color:var(--red-soft);color:var(--red)}
+.news-item .fav.on{background:var(--red);border-color:var(--red);color:#fff}
+
+/* ---------- FAQ ---------- */
+.faq{background:var(--bg)}
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-size:.96rem;font-weight:600;color:var(--ink);transition:background .2s;
+}
+.faq-q:hover{background:#fdf6f7}
+.faq-q i{font-style:normal;color:var(--red);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.89rem;color:var(--ink-2)}
+
+/* ---------- 加入 / CTA ---------- */
+.join{background:linear-gradient(120deg,var(--red-deep),var(--red));color:#fff}
+.join-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+.join h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .8rem}
+.join p{opacity:.94;margin:0 0 1.2rem;font-size:.95rem}
+.join .mini{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;font-size:.86rem}
+.join .mini span{background:rgba(255,255,255,.14);border-radius:9px;padding:.5rem .7rem}
+.form-card{background:#fff;color:var(--ink);border-radius:16px;padding:1.4rem;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.form-card label{display:block;font-size:.83rem;color:var(--ink-2);margin:.6rem 0 .3rem}
+.form-card input,.form-card select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;font-size:.92rem;
+  font-family:inherit;color:var(--ink);background:#fff;transition:border-color .2s,box-shadow .2s;
+}
+.form-card input:focus,.form-card select:focus{border-color:var(--red-soft);box-shadow:0 0 0 3px rgba(197,58,78,.15);outline:0}
+.form-card .btn{width:100%;justify-content:center;margin-top:1rem;background:var(--red);color:#fff}
+.form-card .btn:hover{background:var(--red-deep)}
+.form-note{font-size:.76rem;color:#8a93a4;margin:.7rem 0 0}
+
+/* ---------- 页脚 ---------- */
+footer.site{background:#161c28;color:#c8d0dd;padding:3rem 0 1.4rem;font-size:.88rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-brand .logo{color:#fff;margin-bottom:.8rem}
+.foot-brand p{color:#98a3b5;margin:0 0 .8rem;max-width:26em}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.foot-grid a{color:#98a3b5;transition:color .2s}
+.foot-grid a:hover{color:#ffb3c0}
+.foot-bottom{
+  border-top:1px solid #2a3242;margin-top:2rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#7c8798;font-size:.8rem;
+}
+
+/* ---------- 浮动工具 ---------- */
+.tools{position:fixed;right:16px;bottom:20px;z-index:80;display:grid;gap:.5rem}
+.tool-btn{
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  display:grid;place-items:center;font-size:1rem;box-shadow:var(--shadow);transition:all .2s;
+}
+.tool-btn:hover{background:var(--red);color:#fff;border-color:var(--red);transform:translateY(-3px)}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s}
+#toTop.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:rgba(28,34,48,.94);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 弹层 ---------- */
+.modal{
+  position:fixed;inset:0;background:rgba(18,22,30,.6);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.3);animation:fadeUp .28s ease;
+}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.modal-box h3{margin:0 0 .6rem;font-size:1.1rem;color:var(--red-deep)}
+.modal-box p{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.modal-actions button{border-radius:999px;padding:.5rem 1.1rem;font-size:.88rem;border:1px solid var(--line);background:#fff;color:var(--ink-2)}
+.modal-actions button.primary{background:var(--red);border-color:var(--red);color:#fff}
+.modal-actions button:hover{opacity:.9}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;padding:3.2rem 0 3.6rem}
+  .hero-card{max-width:560px}
+  .about-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-works{grid-template-columns:repeat(2,1fr)}
+  .guide-grid{grid-template-columns:repeat(2,1fr)}
+  .tips{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .join-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 4vw;gap:.2rem;
+    display:none;box-shadow:0 12px 28px rgba(28,34,48,.12);
+  }
+  nav.links.open{display:flex}
+  nav.links a{padding:.7rem .9rem}
+  .burger{display:block;margin-left:auto}
+  .searchbox{order:3;width:100%}
+  .searchbox input{width:100%}
+  .nav{flex-wrap:wrap}
+  .nav-tools{width:100%;order:4}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .hero-stats strong{font-size:1.05rem}
+  .grid-works{grid-template-columns:1fr}
+  .guide-grid,.tips{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.8rem 0}
+  .tools{right:10px;bottom:12px}
+  .tool-btn{width:42px;height:42px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="ticker">
+  <div class="wrap">
+    <b>红描大本营18</b>
+    <span>2026 冬季「十八笔」主题征集已开启 · 截稿 12 月 28 日</span>
+    <span>· 官方入口同步开放报名</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="红描大本营18 首页">
+      <span class="mark" aria-hidden="true">描</span>
+      <span>红描<em>大本营18</em></span>
+    </a>
+
+    <nav class="links" id="mainNav" aria-label="主导航">
+      <a href="#about" class="active">关于我们</a>
+      <a href="#works">作品赏</a>
+      <a href="#guide">创作指南</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+
+    <div class="nav-tools">
+      <form class="searchbox" id="searchForm" role="search" onsubmit="return false;">
+        <label for="q" class="sr-only" style="position:absolute;left:-9999px">搜索红描大本营18作品</label>
+        <input id="q" type="search" placeholder="搜索作品 / 主题" autocomplete="off">
+        <button type="submit" aria-label="搜索">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="kicker">Since 2018 · 红描大本营18</span>
+        <h1 id="heroTitle">红描大本营18，<br>把每一笔<span>朱红</span>都留在纸上</h1>
+        <p class="lead">
+          红描大本营18 是一个以线条与朱红为语言的创作社区。从前期的线稿起形、设色配比，到成品装裱与编号归档，
+          我们把「红描」当作一门需要长期练习的手艺。这里没有速成，只有可被反复验证的方法与同行者。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">浏览今日精选作品</a>
+          <a class="btn btn-ghost" href="#join">领取新人练习包</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div role="listitem"><strong>8 年</strong><small>红描主题运营</small></div>
+          <div role="listitem"><strong>12.6 万</strong><small>已登记作品</small></div>
+          <div role="listitem"><strong>46 位</strong><small>常驻指导作者</small></div>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="本周推荐">
+        <h2>本周推荐 · 编号 18-2036</h2>
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=70" alt="红描大本营18 会员作品《冬窗朱影》的线稿与朱红设色局部" loading="lazy">
+        <p>《冬窗朱影》以细密平涂打底，再用三层淡朱罩染，纸面保留约两成留白，是红描大本营18 冬季主题中层次最完整的作品之一。</p>
+        <div class="meta"><span>作者：临川·九笔</span><span>收藏 1,842</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="stats-band" aria-label="社区数据概览">
+    <div class="wrap stats-grid">
+      <div><b>36</b><span>红描技法专题</span></div>
+      <div><b>203</b><span>已开放曲目主题</span></div>
+      <div><b>94%</b><span>练习包领取完成率</span></div>
+      <div><b>4.8</b><span>年费会员满意度</span></div>
+    </div>
+  </div>
+
+  <!-- 关于 -->
+  <section class="about" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="tag">About</span>
+          <h2 id="aboutTitle">红描大本营18 是怎样的地方</h2>
+          <p>我们把「红描」理解为一件事：用稳定的线条把形体交代清楚，用克制的朱红把情绪安放进去。红描大本营18 想让这件事被更多人看见、被更久地做下去。</p>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1000&q=70" alt="红描大本营18 工作台一角，摆放朱红颜料与练习纸" loading="lazy">
+          <figcaption>红描大本营18 ・ 日常练习台</figcaption>
+        </figure>
+        <div>
+          <p>
+            红描大本营18 成立于 2018 年，最初只是十几个人的周末练习群（每周一张纸）。八年间，我们把这套练习整理成了可检索的档案：
+            每种线型、每层设色、每次失败，都留下编号与说明。今天，红描大本营18 的档案库已经覆盖从起形到成品的完整链路，
+            并开放给所有愿意动手的人。
+          </p>
+          <p>
+            我们坚持三件事：不做玄学技法、不贩卖焦虑、不用滤镜代替练习。红描大本营18 的每一条技法建议都附带材料规格与失败案例，
+            因为你真正需要的不是「画得像」，而是「下一次还能画得出来」。
+          </p>
+          <ul>
+            <li><b>公开技法档案</b>：每季度更新 4～6 个专题，含线型演示与设色参数。</li>
+            <li><b>编号制作品库</b>：所有入档作品带编号、材料记录与完成时长。</li>
+            <li><b>同城共练</b>：14 个城市小组，每月一次线下共练与互评。</li>
+            <li><b>新人 21 天路径</b>：从直线与圆弧开始，先练手稳，再谈设色。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <!-- 作品 -->
+  <section class="works" id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="tag">Works</span>
+          <h2 id="worksTitle">红描大本营18 作品赏</h2>
+          <p>以下作品均来自红描大本营18 编号档案库。可按主题筛选，点击爱心记录你喜欢的那一笔。</p>
+        </div>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="作品主题筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="冬" role="tab" aria-selected="false">冬景</button>
+        <button class="chip" data-filter="器物" role="tab" aria-selected="false">器物</button>
+        <button class="chip" data-filter="人物" role="tab" aria-selected="false">人物</button>
+        <button class="chip" data-filter="建筑" role="tab" aria-selected="false">建筑</button>
+      </div>
+
+      <div class="grid-works" id="workGrid">
+
+        <article class="card" data-tags="冬">
+          <figure><img src="https://images.unsplash.com/photo-1580508401966-e2b7d1b1f4a2?auto=format&fit=crop&w=800&q=70" alt="红描大本营18 冬景作品《雪后檐线》的朱红勾线与留白" loading="lazy"></figure>
+          <div class="body">
+            <span class="badge">冬景</span>
+            <h3>《雪后檐线》· 编号 18-2041</h3>
+            <p>以三道平行檐线压住画面，朱红只在檐角出现一次。作者说，留白不是空，是雪的声音。</p>
+            <div class="foot">
+              <span>临川·九笔</span>
+              <button class="like-btn" data-likes="1286" aria-pressed="false">♥ <span>1286</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="器物">
+          <figure><img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=800&q=70" alt="红描大本营18 器物题材作品《朱漆小盏》的勾线设色细节" loading="lazy"></figure>
+          <div class="body">
+            <span class="badge">器物</span>
+            <h3>《朱漆小盏》· 编号 18-2033</h3>
+            <p>盏口用极细线收边，腹部三次淡朱罩染。作者把失败的两稿也一并归档，标注了「稀释过度导致发灰」。</p>
+            <div class="foot">
+              <span>北塘·阿砚</span>
+              <button class="like-btn" data-likes="972" aria-pressed="false">♥ <span>972</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人物">
+          <figure><img src="https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?auto=format&fit=crop&w=800&q=70" alt="红描大本营18 人物题材作品《扶栏的人》侧影线描与朱红局部" loading="lazy"></figure>
+          <div class="body">
+            <span class="badge">人物</span>
+            <h3>《扶栏的人》· 编号 18-2027</h3>
+            <p>不画五官，只保留肩颈与手的转折。红描大本营18 人物专题里被引用最多的一张线稿。</p>
+            <div class="foot">
+              <span>南麓·小满</span>
+              <button class="like-btn" data-likes="1543" aria-pressed="false">♥ <span>1543</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="建筑">
+          <figure><img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=70" alt="红描大本营18 建筑题材作品《老城门三重线》的直尺勾线局部" loading="lazy"></figure>
+          <div class="body">
+            <span class="badge">建筑</span>
+            <h3>《老城门三重线》· 编号 18-2019</h3>
+            <p>全部由直尺完成，耗时 26 小时。作者提示：起形时务必先校准纸面角度，否则第三重线必然歪斜。</p>
+            <div class="foot">
+              <span>东仓·十七</span>
+              <button class="like-btn" data-likes="764" aria-pressed="false">♥ <span>764</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="冬 器物">
+          <figure><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=800&q=70" alt="红描大本营18 冬日静物作品《炭火与红结》的朱红点睛" loading="lazy"></figure>
+          <div class="body">
+            <span class="badge">冬景 · 器物</span>
+            <h3>《炭火与红结》· 编号 18-2046</h3>
+            <p>整幅只用两种红：朱砂打底、胭脂点结。暖调来源不是颜色，而是线条的疏密节奏。</p>
+            <div class="foot">
+              <span>西河·青禾</span>
+              <button class="like-btn" data-likes="1108" aria-pressed="false">♥ <span>1108</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人物 建筑">
+          <figure><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="红描大本营18 多人共练现场，桌面铺开红描练习稿" loading="lazy"></figure>
+          <div class="body">
+            <span class="badge">人物 · 建筑</span>
+            <h3>《共练午后》· 编号 18-2050</h3>
+            <p>红描大本营18 成都小组的现场速写。四个人、四支笔，同一张长桌上各自留下一段线。</p>
+            <div class="foot">
+              <span>成都小组·十一</span>
+              <button class="like-btn" data-likes="689" aria-pressed="false">♥ <span>689</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的作品，换个关键词试试，比如「冬」「器物」「建筑」。</p>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <!-- 指南 -->
+  <section class="guide" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="tag">Guide</span>
+          <h2 id="guideTitle">红描大本营18 创作四步法</h2>
+          <p>这是红描大本营18 档案库中被反复验证的流程，适合第一次接触红描的人照做。不必求快，先求稳。</p>
+        </div>
+      </div>
+
+      <div class="guide-grid">
+        <div class="step">
+          <div class="no">01</div>
+          <h3>纸与笔先到位</h3>
+          <p>推荐 200g 以上细纹水彩纸，装配 0.05、0.1、0.3 三支针管笔。纸面吸水率不稳，是红描最常见的失败起点。</p>
+        </div>
+        <div class="step">
+          <div class="no">02</div>
+          <h3>直线与圆弧打底</h3>
+          <p>用轻压直线练手稳，圆弧不描两遍。红描大本营18 新人训练包里大约三分之二是纯线型练习。</p>
+        </div>
+        <div class="step">
+          <div class="no">03</div>
+          <h3>朱红分三层罩染</h3>
+          <p>第一层定明度，第二层收边缘，第三层才点睛。每层必须等干透，宁慢不糙。</p>
+        </div>
+        <div class="step">
+          <div class="no">04</div>
+          <h3>编号归档留底稿</h3>
+          <p>成品与失败稿一并编号。红描大本营18 的经验是：三年后让你进步的，往往是那张没画成的底稿。</p>
+        </div>
+      </div>
+
+      <div class="tips">
+        <div class="tip">
+          <b>关于用红</b>
+          <span>朱红面积建议不超过画面 15%，作为视觉锚点；大面积铺红容易让线条失去存在感。</span>
+        </div>
+        <div class="tip">
+          <b>关于留白</b>
+          <span>留白是画面的呼吸口。红描大本营18 的评图标准里，留白位置比留白多少更重要。</span>
+        </div>
+        <div class="tip">
+          <b>关于失败稿</b>
+          <span>别撕。写下当时的材料与判断，标注错误类型。它比成功稿更能说明你的问题在哪。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section class="news" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="tag">News</span>
+          <h2 id="newsTitle">红描大本营18 动态资讯</h2>
+          <p>赛事、专题开放、线下共练与档案更新，都在这里同步。</p>
+        </div>
+      </div>
+
+      <div class="news-grid">
+        <article class="news-main">
+          <span class="badge" style="display:inline-block;font-size:.74rem;background:#fdeef0;color:var(--red);border-radius:6px;padding:.18rem .55rem;font-weight:600">深度</span>
+          <h3>红描大本营18 冬季「十八笔」主题征集开启</h3>
+          <p>
+            冬季主题已正式上线。本届命题要求在一张 A4 纸内完成「十八笔以内」的成稿，重点是每一笔都承担明确的信息量，
+            而不是靠数量堆密度。红描大本营18 邀请了 9 位常驻指导作者提供命题示范，其中 4 份示范将公开底稿与材料参数。
+            征集时间为 2026 年 11 月 20 日至 12 月 28 日，面向所有注册会员开放，无需报名费。
+          </p>
+          <p>
+            评审采用两轮制：第一轮只看线型是否站得住，第二轮才看设色与整体关系。往届数据显示，第一轮淘汰的作品里有七成是因为
+            起形阶段纸面受潮变形，而非技法问题。这也是今年新增「材料自检清单」的原因。
+          </p>
+          <div class="hero-cta" style="margin-top:.4rem">
+            <a class="btn btn-primary" href="#join" style="background:var(--red);color:#fff">打开官方入口</a>
+            <button class="btn btn-ghost" id="copyLink" style="border-color:var(--line);color:var(--ink-2)">复制征集页链接</button>
+          </div>
+        </article>
+
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-12-01">12-01</time>
+            <div>
+              <h4>红描大本营18 新增「线型索引」检索</h4>
+              <p>可按直线、圆弧、折线、排线四类检索档案，支持叠加材料筛选。</p>
+            </div>
+            <button class="fav" aria-pressed="false">收藏</button>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-26">11-26</time>
+            <div>
+              <h4>同城共练落地 14 城，月度排期公布</h4>
+              <p>每月第三个周六下午，由城市小组轮值主持，含互评环节。</p>
+            </div>
+            <button class="fav" aria-pressed="false">收藏</button>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-18">11-18</time>
+            <div>
+              <h4>《设色参数手册》第 5 版开放下载</h4>
+              <p>收录 36 组朱红稀释比例与三次罩染后的观感记录。</p>
+            </div>
+            <button class="fav" aria-pressed="false">收藏</button>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-09">11-09</time>
+            <div>
+              <h4>新人 21 天路径改版，新增笔压自测</h4>
+              <p>用三段直线体感自测，判断是否需要换笔或换纸。</p>
+            </div>
+            <button class="fav" aria-pressed="false">收藏</button>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="tag">FAQ</span>
+          <h2 id="faqTitle">关于红描大本营18 的常见问题</h2>
+          <p>以下问题来自红描大本营18 官方入口的客服记录，整理后按高频排序。</p>
+        </div>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没画过画，可以直接加入红描大本营18 吗？<i>+</i></button>
+          <div class="faq-a"><p>可以。红描大本营18 新人路径从直线和圆弧开始，前七天不需要任何绘画基础，只需要一张纸、一支笔和每天二十分钟。档案库里也有专门的「零基础第一周」专题，按顺序做完即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">红描大本营18 的材料清单必须按推荐购买吗？<i>+</i></button>
+          <div class="faq-a"><p>不必。我们推荐的是参数的上下限，而不是品牌。只要纸的克重与吸水率落在建议区间、笔的线宽能稳定输出，任何品牌都可以。手册里也标注了常见替代材料的观感差异。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">投稿作品会不会被二次使用？<i>+</i></button>
+          <div class="faq-a"><p>不会。红描大本营18 的编号档案仅用于站内展示与技法引用，使用前会联系作者确认范围。若作者不希望参与展示，可在个人页一键下架并保留编号。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线下共练需要自己带工具吗？<i>+</i></button>
+          <div class="faq-a"><p>建议自带。城市小组会提供备用纸与基础笔，但每个人习惯的笔压不同，自带工具能让互评更有参考价值。首次参加不熟悉流程也没关系，现场会先做一轮统一的纸面测试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">会员到期后作品档案会被删除吗？<i>+</i></button>
+          <div class="faq-a"><p>不会删除，只是转为只读状态。编号、材料记录与完成时长都会保留，续期后恢复编辑与投稿权限。这也是红描大本营18 编号制档案的设计初衷：作品比会员期寿命更长。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 加入 -->
+  <section class="join" id="join" aria-labelledby="joinTitle">
+    <div class="wrap join-grid">
+      <div>
+        <h2 id="joinTitle">从今天起，和红描大本营18 一起练</h2>
+        <p>
+          注册后即可免费领取「新人 21 天练习包」，包含线型练习纸样、朱红稀释对照表与一份失败示例说明。
+          我们不做承诺式营销，只提供可执行的路径：每天二十分钟，二十一天之后，你会拿到一张自己都不太敢相信的线稿。
+        </p>
+        <div class="mini">
+          <span>✓ 免费领取练习包</span>
+          <span>✓ 开放档案库检索</span>
+          <span>✓ 月度高频答疑</span>
+          <span>✓ 同城共练优先报名</span>
+        </div>
+      </div>
+
+      <form class="form-card" id="joinForm" novalidate>
+        <label for="nick">你的称呼</label>
+        <input id="nick" name="nick" type="text" placeholder="例如：临川·九笔" required>
+        <label for="city">所在城市</label>
+        <select id="city" name="city">
+          <option>北京</option><option>上海</option><option>广州</option><option>成都</option>
+          <option>杭州</option><option>武汉</option><option>西安</option><option>其他城市</option>
+        </select>
+        <label for="mail">邮箱（用于发送练习包）</label>
+        <input id="mail" name="mail" type="email" placeholder="name@example.com" required>
+        <button class="btn" type="submit">领取新人 21 天练习包</button>
+        <p class="form-note">提交即表示同意红描大本营18 仅将邮箱用于练习包与活动通知，可随时退订。</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <div class="logo"><span class="mark" aria-hidden="true">描</span><span>红描<em>大本营18</em></span></div>
+      <p>红描大本营18 是一个以线条与朱红为语言的创作社区，从 2018 年起记录每一次落笔。</p>
+      <p>合作与投稿：hello@hongmiao18.example</p>
+    </div>
+    <div>
+      <h4>快速入口</h4>
+      <ul>
+        <li><a href="#about">关于红描大本营18</a></li>
+        <li><a href="#works">作品赏</a></li>
+        <li><a href="#guide">创作四步法</a></li>
+        <li><a href="#join">新人练习包</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容专题</h4>
+      <ul>
+        <li><a href="#works">冬景线稿</a></li>
+        <li><a href="#works">器物设色</a></li>
+        <li><a href="#works">人物速写</a></li>
+        <li><a href="#works">建筑勾线</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>服务与支持</h4>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#" id="reportLink">内容反馈</a></li>
+        <li><a href="#join">会员服务</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 红描大本营18 · 保留所有权利</span>
+    <span>红描大本营18 官方入口 · 本站作品编号档案说明详见常见问题</span>
+  </div>
+</footer>
+
+<div class="tools" aria-label="页面工具">
+  <button class="tool-btn" id="shareBtn" title="分享本页" aria-label="分享本页">↗</button>
+  <button class="tool-btn" id="topBtn" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal-box">
+    <h3 id="authorTitle">作者信息</h3>
+    <p id="authorBody"></p>
+    <div class="modal-actions">
+      <button class="primary" data-close>知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>请选择反馈类型，红描大本营18 编辑部会在 2 个工作日内核对档案记录并回复。</p>
+    <div class="modal-actions">
+      <button class="primary" id="reportSubmit">提交反馈</button>
+      <button data-close>取消</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 工具函数 */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var y = window.scrollY + 140, idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= y) idx = i; });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+
+  /* 2. 搜索 / 筛选前端反馈 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var qInput = document.getElementById('q');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (qInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchKw = (!kw) || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  qInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      applyFilter();
+      if(document.getElementById('works')){
+        if(qInput.value.trim()){
+          document.getElementById('works').scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      }
+    }, 220);
+  });
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    toast(qInput.value.trim() ? '已按「' + qInput.value.trim() + '」筛选作品' : '已显示全部作品');
+  });
+
+  /* 3. 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var span = btn.querySelector('span');
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      span.textContent = on ? (base + 1) : base;
+      btn.classList.remove('pop');
+      void btn.offsetWidth;
+      btn.classList.add('pop');
+      toast(on ? '已记下你喜欢的一笔' : '已取消喜欢');
+    });
+  });
+
+  /* 4. 收藏状态切换 */
+  document.querySelectorAll('.news-item .fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已收藏到红描大本营18 资讯夹' : '已取消收藏');
+    });
+  });
+
+  /* 5. FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 6. 复制链接 Toast */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href.split('#')[0] + '#join';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('征集页链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制本文链接');
+    }
+  });
+
+  /* 7. 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: location.href}).catch(function(){});
+    }else{
+      toast('已生成分享提示：把红描大本营18 推荐给你的一起练的人');
+    }
+  });
+
+  /* 8. 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  topBtn.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+  window.addEventListener('scroll', function(){
+    topBtn.style.opacity = window.scrollY > 420 ? '1' : '0';
+    topBtn.style.pointerEvents = window.scrollY > 420 ? 'auto' : 'none';
+    syncNav();
+  }, {passive:true});
+  topBtn.style.opacity = '0'; topBtn.style.pointerEvents = 'none';
+
+  /* 9. 报名表单校验 */
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var nick = document.getElementById('nick');
+    var mail = document.getElementById('mail');
+    if(!nick.value.trim()){ nick.focus(); toast('请先填写你的称呼'); return; }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail.value.trim())){ mail.focus(); toast('请填写有效的邮箱地址'); return; }
+    toast('已登记，练习包将在 10 分钟内发送至 ' + mail.value.trim());
+    this.reset();
+  });
+
+  /* 10. 作者信息弹窗（作品卡片底部作者名） */
+  var authorModal = document.getElementById('authorModal');
+  var authorBody = document.getElementById('authorBody');
+  document.querySelectorAll('#workGrid .card .foot > span').forEach(function(span){
+    span.style.cursor = 'pointer';
+    span.setAttribute('tabindex','0');
+    span.setAttribute('role','button');
+    span.title = '查看作者信息';
+    function open(){
+      var card = span.closest('.card');
+      var title = card ? card.querySelector('h3').textContent : '';
+      authorBody.textContent = span.textContent + ' —— 红描大本营18 常驻作者，专注' + title.replace(/《|》|·.*$/g, '') + '方向。累计入档作品 30 余件，偏好淡朱罩染与密集排线，并公开全部失败底稿。';
+      authorModal.classList.add('show');
+    }
+    span.addEventListener('click', open);
+    span.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); open(); } });
+  });
+
+  /* 11. 反馈弹窗 */
+  var reportModal = document.getElementById('reportModal');
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    reportModal.classList.add('show');
+  });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    reportModal.classList.remove('show');
+    toast('反馈已提交，感谢你帮助红描大本营18 保持档案准确');
+  });
+
+  document.addEventListener('click', function(e){
+    if(e.target.hasAttribute('data-close') || e.target.classList.contains('modal')){
+      e.target.closest('.modal').classList.remove('show');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      authorModal.classList.remove('show');
+      reportModal.classList.remove('show');
+    }
+  });
+
+  /* 初始化 */
+  applyFilter();
+  syncNav();
+})();
+</script>
+</body>
+</html>
